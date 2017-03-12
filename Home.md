@@ -7,6 +7,6 @@ Since I'm still working on building my new MDF (Main Distribution Facility) my o
 More to come soon below is a quick pic of my MDF (messy I know).. You don't see all the HD below or the MAC Minis (converted to 12v) running various home server functions, iCloud server, Plex, etc..
 
 
-My Messy MDF:
+### My Messy MDF:
 
 ![](http://asdfi.com/github/images/mdf1.jpg)
