@@ -9,7 +9,7 @@ Every device in my house will be converted to run on DC or Propane if at all pos
 
 ### My Network
 
-I use a Ubiquity [16 Port 150w POE+](http://amzn.to/2ndHfx4) and their [8Port 150w POE+](http://amzn.to/2mgARRC) for my backbone. For my home WiFi network i use various Ubiquity access points. Their ([UAP-AC-PRO-US](http://amzn.to/2mXJy6N) is mainly for my house area. I use their [BulletM2 Titanium 2.4GHz 802.11n/g](http://amzn.to/2njsIg9) and [NanoStation loco M5](http://amzn.to/2lRyB7d) to cover the rest of my 10 acres.
+I use a Ubiquity [16 Port 150w POE+](http://amzn.to/2ndHfx4) and their [8 Port 150w POE+](http://amzn.to/2mgARRC) for my backbone. For my home WiFi network i use various Ubiquity access points. Their [UAP-AC-PRO-US](http://amzn.to/2mXJy6N) is mainly for my house area. I use their [BulletM2 Titanium 2.4GHz 802.11n/g](http://amzn.to/2njsIg9) and [NanoStation loco M5](http://amzn.to/2lRyB7d) to cover the rest of my 10 acres.
 
 I also use Ubiquity UniFi Security Video solution. I love the Ubiquity Software Networking approach and their products are very reasonable.  
 
