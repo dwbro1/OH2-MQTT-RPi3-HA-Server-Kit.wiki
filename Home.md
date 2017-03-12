@@ -7,14 +7,14 @@ First let me say this has been some undertaking. The network is taken care of by
 
 Every device in my house will be converted to run on DC or Propane if at all possible, even my HVAC. For my automation, trying to keep it simple and develop everything running on either Raspberry PIs or NodeMCU ESP-12Es. Trying to maintain only MQTT as the transport protocol for all home automation. Ok, let's get into the weeds a little on my setup.
 
-### My Network
+### Home Network
 
 I use a Ubiquity [16 Port 150w POE+](http://amzn.to/2ndHfx4) and their [8 Port 150w POE+](http://amzn.to/2mgARRC) for my backbone. For my home WiFi network i use various Ubiquity access points. Their [UAP-AC-PRO-US](http://amzn.to/2mXJy6N) is mainly for my house area. I use their [BulletM2 Titanium 2.4GHz 802.11n/g](http://amzn.to/2njsIg9) and [NanoStation loco M5](http://amzn.to/2lRyB7d) to cover the rest of my 10 acres. My Internet connection is a 20MB down and 2MB up DSL by CenturyLink (POS Provider but my only option). I use the [Ubiquity Security Gateway (USG)](http://amzn.to/2lRBHZ0) to connect to my DSL Modem to provide Firewall and DMZ functionality.
 
-### Network Clients and Servers
-
-
 I also use Ubiquitys' UniFi Security Video solution. I did not purchase their network video recorder [UVC-NVR](http://amzn.to/2mXMG2x) instead I purchased an [Intel NUC NUC5CPYH](http://amzn.to/2ntTMIN) and run Windows 10 on it with the UniFi Video [Unifi Video Software Win 7/8](https://www.ubnt.com/download/unifi-video) (works on Win 10). I use two different of their cameras the [UVC-G3](http://amzn.to/2mgDzqg) and their [UVC-G3-DOME](http://amzn.to/2mBi8Tl). They are POE+ so no need for separate power source when plugged into their POE+ switches. I use and internal 120G SSD and 8G Ram in the Intel NUC but it is a BAD idea to record video to an SSD drive plus 120G isn't very much room. Instead I use and external [WD Purple 4TB Surveillance Hard Disk Drive](http://amzn.to/2mgiKeM) connected via the [Cable Matters USB 3.0 SATA Hard Drive Docking Station](http://amzn.to/2njEk2T). With 4 cameras recording 30FPS 1080p I can record video and sound for months.
+
+### Network Clients and Servers
+We probably have 7 Macs around the house and untold iPhones, iPads, etc.. (A big Mac family). Before any haters jump in, I've been a Systems Engineer for 30 years. I don't mind fixing other peoples stuff (Windows), I just like mine to work when I get home. I use a MAC Mini (Mid 2011) 8 Gigs of Ram to run OS/X Server with various services including Plex Media Server. For our TVs we use Raspberry PI3s with OSMC (Kodi/XBMC). We use Google Home to drive the kids crazy and for voice control of our automation devices via HA-Bridge and OpenHab (details later). 
 
 ### My Home Lights
 
