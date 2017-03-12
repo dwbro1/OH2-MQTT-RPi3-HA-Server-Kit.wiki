@@ -1,4 +1,4 @@
-# DW's Home Automation Project
+# OG Home Automation Project
 
 First let me say this has been some undertaking. The network is taken care of by Ubiquity network switches separate VLANS for security cams, media (Kodi, Chromecast, etc..) and normal traffic including automation devices (may create separate VLAN later for them.
 
