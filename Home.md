@@ -13,6 +13,12 @@ I use a Ubiquity [16 Port 150w POE+](http://amzn.to/2ndHfx4) and their [8 Port 1
 
 I also use Ubiquitys' UniFi Security Video solution. I did not purchase their network video recorder [UVC-NVR](http://amzn.to/2mXMG2x) instead I purchased an [Intel NUC NUC5CPYH](http://amzn.to/2ntTMIN) and run Windows 10 on it with the UniFi Video [Unifi Video Software Win 7/8](https://www.ubnt.com/download/unifi-video) (works on Win 10). I use two different of their cameras the [UVC-G3](http://amzn.to/2mgDzqg) and their [UVC-G3-DOME](http://amzn.to/2mBi8Tl). They are POE+ so no need for separate power source when plugged into their POE+ switches. I use and internal 120G SSD and 8G Ram in the Intel NUC but it is a BAD idea to record video to an SSD drive plus 120G isn't very much room. Instead I use and external [WD Purple 4TB Surveillance Hard Disk Drive](http://amzn.to/2mgiKeM) connected via the [Cable Matters USB 3.0 SATA Hard Drive Docking Station](http://amzn.to/2njEk2T). With 4 cameras recording 30FPS 1080p I can record video and sound for months.
 
+### My Home Lights
+
+I wanted to use 12v strip lights where at all possible, although I run most at 10v since it uses about half the power, approximately 1A per 16 foot strip. Primarily I use the [SUPERNIGHT 300LED Cool White LED Strips](http://amzn.to/2mgyazl) when possible. I use various other 12v LED lights but these are mostly used throughout the house.
+
+
+### Under Construction (Not ready to read yet)
 I have already begun adding 12v lights, strips mostly but other LEDs also, to the house and outside. 
 
 My Macs, monitors, speakers (gotta find that humm), lights, everything is powered DC. I use 16 Channel 12v 30A Power Distribution Box19 12v power supplies (30A) with 2A fused circuits (string some together if I need more than 2A). Solar panels and banks are coming, for now powering with AC:DC converters. Later will be native 48V main trunk in house with DC:DC regulators at each distribution box instead of AC:DC converters.
