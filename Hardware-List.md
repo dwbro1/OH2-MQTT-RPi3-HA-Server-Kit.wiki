@@ -1,6 +1,10 @@
 This is a list of the hardware used in this project and links (affiliated) to where you can purchase yours.
 
-# LIST NOT COMPLETE
+### Network Hardware
+
+
+
+
 
 ### IDF Hardware
 * Raspberry PI 3 (Barebones Kit) - http://amzn.to/2mgRyMO
@@ -17,11 +21,3 @@ This is a list of the hardware used in this project and links (affiliated) to wh
 * M3 Stand-Offs Female to Female - http://amzn.to/2necW9N
 * M3 PC Screws for Stand-Offs - http://amzn.to/2mBxlnB
 
-
-Wire
-
-https://www.amazon.com/gp/product/B00RMBC5I0/ref=as_li_tl?ie=UTF8&tag=g0573-20&camp=1789&creative=9325&linkCode=as2&creativeASIN=B00RMBC5I0&linkId=d62ffd5fcf91247dbcd0c8d920fc9927
-
-
-
-Digital current Meter
