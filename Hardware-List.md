@@ -9,8 +9,11 @@ https://www.amazon.com/gp/product/B01CD5VC92/ref=as_li_tl?ie=UTF8&tag=g0573-20&c
 Or we prefer this kit for the money
 
 Raspberry PI 3 (UL Rated Power Supply, Heat Sinks and Case)
+<iframe style="width:120px;height:240px;" marginwidth="0" marginheight="0" scrolling="no" frameborder="0" src="//ws-na.amazon-adsystem.com/widgets/q?ServiceVersion=20070822&OneJS=1&Operation=GetAdHtml&MarketPlace=US&source=ac&ref=qf_sp_asin_til&ad_type=product_link&tracking_id=g0573-20&marketplace=amazon&region=US&placement=B01C6EQNNK&asins=B01C6EQNNK&linkId=aee5fa6148a12107804e77c463f352af&show_border=false&link_opens_in_new_window=true&price_color=333333&title_color=0066c0&bg_color=ffffff">
+    </iframe>
 
-https://www.amazon.com/gp/product/B01C6FFNY4/ref=as_li_tl?ie=UTF8&tag=g0573-20&camp=1789&creative=9325&linkCode=as2&creativeASIN=B01C6FFNY4&linkId=b04c87dfd3aea671707c5b07f64329ad
+
+http://amzn.to/2lRuU1j
 
 Raspberry PI Logic Level Converter (Required to raise GPIO pins from 3.3v to 5.0v for Sainsmart Relays to work)
 
