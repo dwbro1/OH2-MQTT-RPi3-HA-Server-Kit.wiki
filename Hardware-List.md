@@ -41,6 +41,7 @@ This is a list of the hardware used in this project and links (affiliated) to wh
 * MegaWatt (TM) 30 Amp 9.5-15v Power Supply (Don't buy cheaper model) - http://amzn.to/2mgWgKm
 * MURRAY Ground Bar Kit 15 Position - http://amzn.to/2mBrEpu
 * DROK DC 100A/75mV Amp/Volt Meter & Shunt - http://amzn.to/2mgRjRH
+* DC 12V/24V to 5V 10A Converter Step Down Regulator - http://amzn.to/2mgYLwd
 * M3 Stand-Offs Female to Female - http://amzn.to/2necW9N
 * M3 PC Screws for Stand-Offs - http://amzn.to/2mBxlnB
 
