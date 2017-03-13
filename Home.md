@@ -20,7 +20,7 @@ We probably have 7 Macs around the house and untold iPhones, iPads, etc.. (A big
 
 ### My Home Lights
 
-I wanted to use 12v strip lights where at all possible, although I run most at 10v since it uses about half the power, approximately 1A per 16 foot strip. Primarily I use the [SUPERNIGHT 300LED Cool White LED Strips](http://amzn.to/2mgyazl) when possible. I use various other 12v LED lights but these are mostly used throughout the house.
+I wanted to use 12v strip lights where at all possible, although I run most at 10v since it uses about half the power for the same brightness, approximately 1A per 16 foot strip. Primarily I use the [SUPERNIGHT 300LED Cool White LED Strips](http://amzn.to/2mgyazl) when possible. I use various other 12v LED lights but these are mostly used throughout the house.
 
 ### OpenHab
 
