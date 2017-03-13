@@ -2,20 +2,15 @@ This is a list of the hardware used in this project and links (affiliated) to wh
 
 # LIST NOT COMPLETE
 
+### IDF Hardware
 * Raspberry PI 3 (Barebones Kit) - http://amzn.to/2mgRyMO
 * Raspberry PI 3 (Bundle - Better Deal) - http://amzn.to/2lRuU1j
+* Raspberry PI Logic Leveler (3.3v to 5.0v) - http://amzn.to/2mBwrqZ
+* SanDisk Ultra 32GB microSDHC - http://amzn.to/2mgIHL8 (Compatibality http://elinux.org/RPi_SD_cards)
+* 16 Channel SainSmart Relay Board (12v version) - http://amzn.to/2njLqEx
+* 18 Port Fuse Panel (Looking for better solution, any ideas let me know)
 
-Raspberry PI Logic Level Converter (Required to raise GPIO pins from 3.3v to 5.0v for Sainsmart Relays to work)
 
-https://www.amazon.com/gp/product/B00XVZ78XI/ref=as_li_tl?ie=UTF8&tag=g0573-20&camp=1789&creative=9325&linkCode=as2&creativeASIN=B00XVZ78XI&linkId=dececc4ed3a6ddc04b449b141fa09af8
-
-SainSmart Relay Board (We use 12v 16 relay version. Watch buying there are 5v versions as well)
-
-https://www.amazon.com/gp/product/B0057OC66U/ref=as_li_tl?ie=UTF8&tag=g0573-20&camp=1789&creative=9325&linkCode=as2&creativeASIN=B0057OC66U&linkId=08cf77a0f179bdfd7bf4f594cc320e8c
-
-18 Port Fuse Panel (Looking for better solution, any ideas let me know)
-
-xxxx://www.xxx.xxx 
 
 Wire
 
@@ -23,7 +18,6 @@ https://www.amazon.com/gp/product/B00RMBC5I0/ref=as_li_tl?ie=UTF8&tag=g0573-20&c
 
 RaspberryPi SD Card (check yours here or buy one below: http://elinux.org/RPi_SD_cards )
 
-https://www.amazon.com/gp/product/B007XZM6VG/ref=as_li_tl?ie=UTF8&tag=g0573-20&camp=1789&creative=9325&linkCode=as2&creativeASIN=B007XZM6VG&linkId=1414a5ed6baf564457076f9e7ddbe406
 
 Enclosure 12x12x4
 
