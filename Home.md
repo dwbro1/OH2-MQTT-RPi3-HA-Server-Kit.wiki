@@ -2,10 +2,6 @@
 
 First let me say this has been some undertaking. The network is taken care of by Ubiquity network switches separate VLANS for security cams, media (Kodi, Chromecast, etc..) and normal traffic including automation devices (may create separate VLAN later for them.
 
-### First What I Find Fun To Do :)
-https://youtu.be/RQiXaGrwTvY?list=PLuYmATQs-J2G1ti9MljxJVPWgII_AUs7i (More interesting at 2:40)
-
-
 ## Project Overview
 
 Every device in my house will be converted to run on DC or Propane if at all possible, even my HVAC. For my automation, trying to keep it simple and develop everything running on either Raspberry PIs or NodeMCU ESP-12Es. Trying to maintain only MQTT as the transport protocol for all home automation. I also have to be very careful with frequencies because I do a lot of work with Drones and use very powerful transmitters (2W sometimes) in the 433MHz, 1.2GHz, 2.4GHz, 5GHz and 900Mhz ranges. 
