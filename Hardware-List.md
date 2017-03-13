@@ -5,8 +5,13 @@ This is a list of the hardware used in this project and links (affiliated) to wh
 * Ubiquity 8 Port 150w POE+ - http://amzn.to/2mgARRC
 * Ubiquity WiFi Access Point (2GHz & 5GHz) - http://amzn.to/2mXJy6N
 * Ubiquity BulletM2 Titanium 2.4GHz 802.11n/g - http://amzn.to/2njsIg9
+* L-com 2.4GHz 15dBi Omnidirectional Antenna N-Female - http://amzn.to/2nkaZFq
 * Ubiquity NanoStation loco M5 - http://amzn.to/2lRyB7d
 * Ubiquity Security Gateway (USG)] - http://amzn.to/2lRBHZ0
+* Ubiquiti POE External Surge Suppressor - http://amzn.to/2mYkMDT
+* Ubiquity TOUGHCable Pro Shielded Ethernet Cable - http://amzn.to/2lRRwif
+* Ubiquity TOUGHCable Connector Ground (20pc) - http://amzn.to/2mgPtAj
+
 
 ### Security Camera and Recording Hardware
 * Ubiquity Network Video Recorder (I did not Use) - http://amzn.to/2mXMG2x
