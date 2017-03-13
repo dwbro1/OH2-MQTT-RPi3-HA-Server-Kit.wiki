@@ -11,6 +11,7 @@ This is a list of the hardware used in this project and links (affiliated) to wh
 * Ubiquiti POE External Surge Suppressor - http://amzn.to/2mYkMDT
 * Ubiquity TOUGHCable Pro Shielded Ethernet Cable - http://amzn.to/2lRRwif
 * Ubiquity TOUGHCable Connector Ground (20pc) - http://amzn.to/2mgPtAj
+* GearIT 1K' Bulk Cat6e Ethernet Cable - http://amzn.to/2lRJVAg
 
 
 ### Security Camera and Recording Hardware
