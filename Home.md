@@ -2,6 +2,9 @@
 
 First let me say this has been some undertaking. The network is taken care of by Ubiquity network switches separate VLANS for security cams, media (Kodi, Chromecast, etc..) and normal traffic including automation devices (may create separate VLAN later for them.
 
+### First What I Find Fun To Do :)
+<iframe width="560" height="315" src="https://www.youtube.com/embed/RQiXaGrwTvY?list=PLuYmATQs-J2G1ti9MljxJVPWgII_AUs7i" frameborder="0" allowfullscreen></iframe>
+
 
 ## Project Overview
 
