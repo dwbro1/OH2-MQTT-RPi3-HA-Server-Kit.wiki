@@ -2,11 +2,9 @@ This is a list of the hardware used in this project and links (affiliated) to wh
 
 # LIST NOT COMPLETE
 
-Raspberry PI 3 (Barebones Kit) - http://amzn.to/2mgRyMO
-
+* Raspberry PI 3 (Barebones Kit) - http://amzn.to/2mgRyMO
 OR
-
-Raspberry PI 3 (UL Rated Power Supply, Heat Sinks and Case Bundle) - http://amzn.to/2lRuU1j
+* Raspberry PI 3 (UL Rated Power Supply, Heat Sinks and Case Bundle) - http://amzn.to/2lRuU1j
 
 Raspberry PI Logic Level Converter (Required to raise GPIO pins from 3.3v to 5.0v for Sainsmart Relays to work)
 
