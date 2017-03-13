@@ -11,11 +11,17 @@ This is a list of the hardware used in this project and links (affiliated) to wh
 ### Security Camera and Recording Hardware
 * Ubiquity Network Video Recorder (I did not Use) - http://amzn.to/2mXMG2x
 * Intel NUC NUC5CPYH (Used instead of NVR above) - http://amzn.to/2ntTMIN
+* NUC RAM - http://amzn.to/2mBsGBQ
+* NUC SSD Drive - http://amzn.to/2mQRoPf
 * Ubiquity UniFi Video Software - https://www.ubnt.com/download/unifi-video
 * Ubiquity UVC-G3 Camera - http://amzn.to/2mgDzqg
 * Ubiquity UVC-G3-DOME Camera - http://amzn.to/2mBi8Tl
 * WD Purple 4TB Surveillance HD - http://amzn.to/2mgiKeM
 * USB 3.0 SATA Hard Drive Docking Station - http://amzn.to/2njEk2T
+
+### Media (Live TV Broadcast over Ethernet)
+* SiliconDust HDHomeRun Connect (dual-tuner) - http://amzn.to/2mBKTiZ
+* Xtreme Signal HDB8X 8-Bay VHF/UHF HDTV Bowtie Antenna - http://amzn.to/2njWTnq
 
 ### IDF Hardware
 * Raspberry PI 3 (Barebones Kit) - http://amzn.to/2mgRyMO
@@ -32,3 +38,5 @@ This is a list of the hardware used in this project and links (affiliated) to wh
 * M3 Stand-Offs Female to Female - http://amzn.to/2necW9N
 * M3 PC Screws for Stand-Offs - http://amzn.to/2mBxlnB
 
+### Heating and Air Conditioning
+* Ecobee3 Thermostat with Sensor (Wi-Fi, 2nd Gen) - http://amzn.to/2lRNzu7
