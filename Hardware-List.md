@@ -3,16 +3,11 @@ This is a list of the hardware used in this project and links (affiliated) to wh
 # LIST NOT COMPLETE
 
 Raspberry PI 3 (Barebones Kit)
+http://amzn.to/2mgRyMO
 
-https://www.amazon.com/gp/product/B01CD5VC92/ref=as_li_tl?ie=UTF8&tag=g0573-20&camp=1789&creative=9325&linkCode=as2&creativeASIN=B01CD5VC92&linkId=9efc7ca37e1b1208c7b022ad08451493
+OR
 
-Or we prefer this kit for the money
-
-Raspberry PI 3 (UL Rated Power Supply, Heat Sinks and Case)
-<iframe style="width:120px;height:240px;" marginwidth="0" marginheight="0" scrolling="no" frameborder="0" src="//ws-na.amazon-adsystem.com/widgets/q?ServiceVersion=20070822&OneJS=1&Operation=GetAdHtml&MarketPlace=US&source=ac&ref=qf_sp_asin_til&ad_type=product_link&tracking_id=g0573-20&marketplace=amazon&region=US&placement=B01C6EQNNK&asins=B01C6EQNNK&linkId=aee5fa6148a12107804e77c463f352af&show_border=false&link_opens_in_new_window=true&price_color=333333&title_color=0066c0&bg_color=ffffff">
-    </iframe>
-
-
+Raspberry PI 3 (UL Rated Power Supply, Heat Sinks and Case Bundle)
 http://amzn.to/2lRuU1j
 
 Raspberry PI Logic Level Converter (Required to raise GPIO pins from 3.3v to 5.0v for Sainsmart Relays to work)
