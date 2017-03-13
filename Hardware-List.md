@@ -6,6 +6,7 @@ This is a list of the hardware used in this project and links (affiliated) to wh
 * Raspberry PI 3 (Barebones Kit) - http://amzn.to/2mgRyMO
 * Raspberry PI 3 (Bundle - Better Deal) - http://amzn.to/2lRuU1j
 * Raspberry PI Logic Leveler (3.3v to 5.0v) - http://amzn.to/2mBwrqZ
+* SMAKN® 40 Pcs 1 Pin F to F Jumpers - http://amzn.to/2ndYK0f
 * SanDisk Ultra 32GB microSDHC - http://amzn.to/2mgIHL8 (Compatibality http://elinux.org/RPi_SD_cards)
 * 16 Channel SainSmart Relay Board (12v version) - http://amzn.to/2njLqEx
 * 18 Port Fuse Panel (Looking for better solution, any ideas let me know)
