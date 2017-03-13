@@ -1,10 +1,21 @@
 This is a list of the hardware used in this project and links (affiliated) to where you can purchase yours.
 
 ### Network Hardware
+* Ubiquity 16 Port 150w POE+ - http://amzn.to/2ndHfx4
+* Ubiquity 8 Port 150w POE+ - http://amzn.to/2mgARRC
+* Ubiquity WiFi Access Point (2GHz & 5GHz) - http://amzn.to/2mXJy6N
+* Ubiquity BulletM2 Titanium 2.4GHz 802.11n/g - http://amzn.to/2njsIg9
+* Ubiquity NanoStation loco M5 - http://amzn.to/2lRyB7d
+* Ubiquity Security Gateway (USG)] - http://amzn.to/2lRBHZ0
 
-
-
-
+### Security Camera and Recording Hardware
+* Ubiquity Network Video Recorder (I did not Use) - http://amzn.to/2mXMG2x
+* Intel NUC NUC5CPYH (Used instead of NVR above) - http://amzn.to/2ntTMIN
+* Ubiquity UniFi Video Software - https://www.ubnt.com/download/unifi-video
+* Ubiquity UVC-G3 Camera - http://amzn.to/2mgDzqg
+* Ubiquity UVC-G3-DOME Camera - http://amzn.to/2mBi8Tl
+* WD Purple 4TB Surveillance HD - http://amzn.to/2mgiKeM
+* USB 3.0 SATA Hard Drive Docking Station - http://amzn.to/2njEk2T
 
 ### IDF Hardware
 * Raspberry PI 3 (Barebones Kit) - http://amzn.to/2mgRyMO
