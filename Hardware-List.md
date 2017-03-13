@@ -23,7 +23,7 @@ This is a list of the hardware used in this project and links (affiliated) to wh
 * SiliconDust HDHomeRun Connect (dual-tuner) - http://amzn.to/2mBKTiZ
 * Xtreme Signal HDB8X 8-Bay VHF/UHF HDTV Bowtie Antenna - http://amzn.to/2njWTnq
 
-### IDF Hardware
+### MDF & IDF Hardware
 * Raspberry PI 3 (Barebones Kit) - http://amzn.to/2mgRyMO
 * Raspberry PI 3 (Bundle - Better Deal) - http://amzn.to/2lRuU1j
 * Raspberry PI Logic Leveler (3.3v to 5.0v) - http://amzn.to/2mBwrqZ
